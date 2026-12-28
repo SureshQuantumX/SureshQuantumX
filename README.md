@@ -1,79 +1,63 @@
-# 👋 Hi, I'm Suresh V (SureshQuantumX)
+# Hi, I'm Suresh V (SureshQuantumX)
 
-Welcome to my GitHub profile! I’m an experienced Software Developer specializing in building robust Android, iOS, and web applications with Flutter. I believe in feature-first development, clean code architecture, and transforming creative ideas into impactful solutions.
+Senior Mobile App Developer specializing in Flutter for Android and iOS. I build, ship, and maintain cross-platform products using Clean Architecture, feature-first development, real-time data, and AI-assisted workflows.
 
----
+## About
 
-## 🚀 About Me
+- **Role:** Senior Mobile App Developer / Senior Software Developer
+- **Location:** Bengaluru, Karnataka, India
+- **Experience:** 5+ years, since November 2021
+- **Focus:** Mobile architecture, Flutter, app releases, payments, maps, WebSockets, and Firebase
+- **Availability:** Open to full-time and freelance opportunities
+- **Team leadership:** Leads the mobile team at Mindorigin; previously led a three-person frontend team at TechieAid
 
-- **Profession:** Software Developer (Flutter Specialist)  
-- **Location:** Bengaluru, Karnataka, India  
-- **Experience:** 3+ years building cross-platform apps  
+## Career
 
-I'm passionate about collaborating on exciting projects, solving real-world problems, and creating seamless user experiences. Let's connect and build something amazing together!
+### Mindorigin Technologies
+**Mobile App Developer — Flutter**  
+**February 2024–Present**
 
----
+Building and shipping the Firstock trading platform across stocks, ETFs, futures and options, mutual funds, IPOs, watchlists, order flows, portfolio insights, WebSockets, Firebase, and TradingView/charting features.
 
-## 🛠️ Skills & Expertise
+### TraQiQ
+**Mobile App Developer — Flutter**  
+**August 2023–January 2024**
 
-- **Languages & Technologies:**  
-  ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)  
-  ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)  
-  ![Java](https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=white)  
-  ![Bloc](https://img.shields.io/badge/Bloc-0047AB?logo=flutter&logoColor=white)  
-  ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)  
-  ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)  
-  ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)  
+Built Picturetime Digiplex, a cinema ticket booking app with authentication, location-aware theatre discovery, seat selection, booking/cancellation, Paytm payments, food and beverage ordering, localization, and app deployment.
 
-- **Architecture & Patterns:**  
-  ✅ Feature-first development  
-  ✅ Clean code architecture  
+### TechieAid
+**Mobile App Developer — Flutter**  
+**November 2021–July 2023**
 
-- **Specialties:**  
-  🗺️ Maps integration (MapMyIndia/Mappls)  
-  🔄 State management  
+Led a three-person frontend team for ride-hailing apps and contributed to a movie discovery, ratings, reviews, and watchlist application. Integrated MapMyIndia/Mappls, location caching, push notifications, ride-state persistence, and OTP workflows.
 
----
+## Featured Work
 
-## 📂 Featured Projects & Experience
+- **Firstock — Stocks & Options Trading:** Flutter trading app with real-time market feeds, option chains, watchlists, orders, P&L, basket and GTT workflows, IPOs, mutual funds, and SIPs.
+- **Picturetime Digiplex — Cinema Booking:** Movie discovery, showtimes, interactive seat selection, payments, and booking cancellation.
+- **Ride-hailing apps:** Separate driver and passenger experiences with maps, ride tracking, OTP, notifications, and payment flows.
+- **Movie discovery and community app:** Search, ratings, reviews, watchlists, and achievement screens.
+- **[compact_number_formatter](https://pub.dev/packages/compact_number_formatter):** A published zero-dependency Dart package for Indian and international number formatting.
 
-### Mindorigin Technologies Private Limited  
-**Flutter Developer | Feb 2024 - Present | Bengaluru South, Karnataka, India**  
-_Working on the Firstock trading application, offering stock trading, strategy creation, screeners, option chain, portfolio management, and many other features._
+## Tech Stack
 
-### TraQiQ Inc.  
-**Software Developer | Aug 2023 - Jan 2024 | Bengaluru, Karnataka, India**  
-_Developed a movie ticket booking app using Flutter.  
-Architected features, implemented Google/manual authentication, user location detection, ticket booking/cancellation, food & beverage ordering, localization, integrated Paytm, and handled app deployment._
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Bloc](https://img.shields.io/badge/Bloc-0047AB?logo=flutter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
-### TechieAid  
-**Software Developer | Oct 2022 - July 2023 | Bengaluru, Karnataka, India**  
-_Ride hailing apps (Driver & Passenger) using Flutter.  
-Led software development, created base architecture, implemented authentication & ride booking, integrated MapMyIndia/Mappls maps, favorite location management, and ride notifications._
+**Architecture:** Clean Architecture, feature-first architecture, MVC, Cubit, flutter_bloc, Riverpod, Provider  
+**Mobile services:** REST APIs, WebSockets, Dio, AutoRoute, GetIt, Injectable, Firebase, Analytics, Crashlytics, Cloud Messaging, Remote Config  
+**Delivery:** Fastlane, Shorebird OTA, Git, Postman, Android Studio, Xcode, VS Code, Cursor
 
-**Software Developer | Nov 2021 - Oct 2022 | Bengaluru, Karnataka, India**  
-_Movie rating app using Flutter.  
-Implemented authentication, movie rating & review, watchlist management, built a recommendation system, integrated award feature, and crafted reusable UI widgets._
+## Connect
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/suresh-v-22b09a211/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/SureshQuantumX)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge)](mailto:i.am.suresh.venkatamuni@gmail.com)
 
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/suresh-v-22b09a211/)  
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail&logoColor=white&style=for-the-badge)](mailto:i.am.suresh.venkatamuni@gmail.com)
-
----
-
-## 📈 GitHub Stats
+## GitHub Stats
 
 ![SureshQuantumX's GitHub stats](https://github-readme-stats.vercel.app/api?username=SureshQuantumX&show_icons=true&theme=radical)
-
----
-
-## ✨ Fun Fact
-
-I believe in continuous learning and love solving challenges with clean, scalable code. Let’s build something impactful together!
-
----
-
-Thanks for visiting my profile! Feel free to explore my repositories, star your favorites, or reach out for collaboration. 🚀
