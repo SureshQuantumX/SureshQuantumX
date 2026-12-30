@@ -40,6 +40,7 @@ Senior Mobile App Developer specializing in Flutter for Android and iOS. I build
 ## Featured Projects
 
 - **[Firstock](https://play.google.com/store/apps/details?id=in.firstock.mobile) / [App Store](https://apps.apple.com/in/app/firstock/id6746480444)** — Stocks and options trading with real-time charts, option chains, watchlists, orders, P&L, basket/GTT workflows, IPOs, mutual funds, SIPs, and CDSL EDIS authorization.
+  - [Firstock demo video 1](assets/firstock-demo-1.mp4) · [Firstock demo video 2](assets/firstock-demo-2.mp4)
 - **[Picturetime Digiplex](https://play.google.com/store/apps/details?id=com.picturetime.customer.mobile) / [App Store](https://apps.apple.com/in/app/picturetime-digiplex/id6475032371)** — Cinema booking with discovery, nearby theatres, showtimes, seat selection, payments, and cancellation.
 - **Ride-hailing apps** — Separate driver/passenger experiences with maps, ride tracking, OTP, notifications, invoices, QR payment, profiles, and feedback.
 - **Movie discovery and community app** — Search, ratings, community reviews, watchlists, and achievement screens.
